@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FansClub - Creator Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.jpg" alt="FansClub Logo">
+      <span>FansClub</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="creator.html">Creators</a></li>
+      <li id="login-link"><a href="login.html">Login</a></li>
+      <li id="signup-link"><a href="login.html?signup=true" class="signup-btn">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Creator Header -->
+  <header class="creator-header">
+    <img src="artist.jpg" alt="Jane Doe">
+    <h1>Jane Doe</h1>
+    <p>Exclusive art tutorials and behind-the-scenes content.</p>
+  </header>
+
+  <!-- Membership Tiers -->
+  <section class="tiers">
+    <h2>Membership Levels</h2>
+    <div class="tier-card bronze">
+      <h3>Bronze</h3>
+      <p>$5/month – Access to exclusive posts</p>
+      <button>Join Bronze</button>
+    </div>
+    <div class="tier-card silver">
+      <h3>Silver</h3>
+      <p>$10/month – Behind-the-scenes content</p>
+      <button>Join Silver</button>
+    </div>
+    <div class="tier-card gold">
+      <h3>Gold</h3>
+      <p>$20/month – 1-on-1 Q&A sessions</p>
+      <button>Join Gold</button>
+    </div>
+  </section>
+
+  <!-- Content Feed -->
+  <section class="feed">
+    <h2>Recent Posts</h2>
+    <div id="posts-container"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 FansClub. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FansClub - Login / Signup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.jpg" alt="FansClub Logo">
+      <span>FansClub</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="creator.html">Creators</a></li>
+      <li id="login-link"><a href="login.html">Login</a></li>
+      <li id="signup-link"><a href="login.html?signup=true" class="signup-btn">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Auth Section -->
+  <section class="auth-section">
+    <h2 id="form-title">Login to FansClub</h2>
+    <p id="form-subtitle">Access your account to support creators.</p>
+
+    <!-- Login Form -->
+    <form class="auth-form" id="login-form">
+      <label for="login-email">Email</label>
+      <input type="email" id="login-email" placeholder="Enter your email" required>
+
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" placeholder="Enter your password" required>
+
+      <button type="submit" class="auth-btn">Login</button>
+      <p class="switch">Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+    </form>
+
+    <!-- Signup Form (hidden by default) -->
+    <form class="auth-form hidden" id="signup-form">
+      <label for="signup-name">Name</label>
+      <input type="text" id="signup-name" placeholder="Enter your name" required>
+
+      <label for="signup-email">Email</label>
+      <input type="email" id="signup-email" placeholder="Enter your email" required>
+
+      <label for="signup-password">Password</label>
+      <input type="password" id="signup-password" placeholder="Create a password" required>
+
+      <button type="submit" class="auth-btn">Sign Up</button>
+      <p class="switch">Already have an account? <a href="#" id="show-login">Login</a></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 FansClub. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js"></script>
+</body>
+</html>

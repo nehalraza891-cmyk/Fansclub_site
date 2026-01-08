@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FansClub - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.jpg" alt="FansClub Logo">
+      <span>FansClub</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="creator.html">Creators</a></li>
+      <li id="login-link"><a href="login.html">Login</a></li>
+      <li id="signup-link"><a href="login.html?signup=true" class="signup-btn">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Support the creators you love</h1>
+    <p>Join and unlock exclusive content.</p>
+    <button class="cta-btn" onclick="window.location.href='login.html?signup=true'">Get Started</button>
+  </section>
+
+  <!-- Featured Creators -->
+  <section class="featured">
+    <h2>Featured Creators</h2>
+    <div class="creator-card">
+      <img src="artist.jpg" alt="Jane Doe">
+      <h3>Jane Doe</h3>
+      <p>Exclusive art tutorials</p>
+      <a href="creator.html" class="profile-link">View Profile</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 FansClub. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js"></script>
+</body>
+</html>
